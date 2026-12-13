@@ -11,7 +11,7 @@
 .florida-controls{display:flex;gap:20px;align-items:end;flex-wrap:wrap;margin-bottom:22px}
 .florida-controls select{max-width:100%;min-width:220px;padding:12px;background:var(--panel);color:var(--ink);border:1px solid var(--line);font:inherit}
 .florida-controls select:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
-.florida-board [hidden]{display:none!important}
+[hidden]{display:none!important}
 .florida-board .tour-card{gap:.6rem}
 .florida-board .tour-card .meta{margin:0 0 12px}
 .florida-board details{margin-top:24px}
@@ -40,14 +40,11 @@
     <section class="tour-board florida-board" aria-labelledby="florida-board-title">
     <div class="section-head tour-board-head">
       <div><div class="eyebrow">In our state</div><h2 id="florida-board-title">Upcoming Florida metal shows</h2></div>
-      <p>Shows to plan your next meetup around, from local stages to touring bands. Member attendance is not yet confirmed. Event listings checked October 6, 2026; follow each link for the latest details and tickets.</p>
+      <p>Shows to plan your next meetup around, from local stages to touring bands. Member attendance is not yet confirmed. Event listings checked December 12, 2026; follow each link for the latest details and tickets.</p>
     </div>
     <aside class="gainesville-spotlight" aria-labelledby="gainesville-title">
       <div class="eyebrow">Close to home</div><h3 id="gainesville-title">Gainesville spotlight</h3>
-      <ul id="gainesville-picks">
-        <li>Oct 17 — Butcher Babies at Heartwood Soundstage</li>
-        <li>Oct 23–25 — THE FEST 24 at multiple venues</li>
-      </ul>
+      <ul id="gainesville-picks"><li>No upcoming Gainesville metal shows confirmed in this update. Browse Florida or send us a local show.</li></ul>
       <button id="gainesville-filter" class="btn" type="button" hidden>Browse Gainesville shows</button>
     </aside>
     <div class="florida-controls">
@@ -56,7 +53,7 @@
           <option value="">All Florida cities</option>
           <option value="Bradenton">Bradenton</option>
           <option value="Clearwater">Clearwater</option>
-          <option value="Destin">Destin</option>
+          <option value="Daytona Beach">Daytona Beach</option><option value="Pensacola">Pensacola</option><option value="Destin">Destin</option>
           <option value="Fort Lauderdale">Fort Lauderdale</option>
           <option value="Gainesville">Gainesville</option>
           <option value="Jacksonville">Jacksonville</option>
@@ -69,329 +66,355 @@
       </div>
       <div><label for="florida-month">Browse by month</label><select id="florida-month" disabled><option value="">All months</option></select></div>
       <button id="florida-reset" class="btn" type="button" hidden>Reset filters</button>
-      <p id="florida-count" class="meta" role="status">45 upcoming Florida listings</p>
+      <p id="florida-count" class="meta" role="status">28 upcoming Florida listings</p>
     </div>
     <p class="calendar-note">Calendar downloads save the show dates as all-day reminders. Check the event link for doors and set times.</p>
-    <div id="florida-shows" class="grid tour-grid">
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-07">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">He Is Legend</h3>
-        <p class="meta"><strong><time datetime="2026-10-07">Oct 7, 2026</time></strong><br>Conduit</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/he-is-legend-the-time-travel-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-08">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">PIG</h3>
-        <p class="meta"><strong><time datetime="2026-10-08">Oct 8, 2026</time></strong><br>Conduit</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-09">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">PIG</h3>
-        <p class="meta"><strong><time datetime="2026-10-09">Oct 9, 2026</time></strong><br>The Orpheum</p>
-        <a class="btn primary" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-10">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">NiNi &amp; Seven Kingdoms</h3>
-        <p class="meta"><strong><time datetime="2026-10-10">Oct 10, 2026</time></strong><br>Conduit</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/nini-seven-kingdoms-and-more-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-11">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">Spite · Stick To Your Guns · No Cure · Vomit Forth</h3>
-        <p class="meta"><strong><time datetime="2026-10-11">Oct 11, 2026</time></strong><br>FIVE</p>
-        <a class="btn primary" href="https://fivejax.com/tickets/spite" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-11">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">NiNi</h3>
-        <p class="meta"><strong><time datetime="2026-10-11">Oct 11, 2026</time></strong><br>The Orpheum</p>
-        <a class="btn primary" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Bradenton" data-end-date="2026-10-12">
-        <div class="kicker">Bradenton, Florida</div>
-        <h3 class="band">Stick To Your Guns · No Cure · Vomit Forth</h3>
-        <p class="meta"><strong><time datetime="2026-10-12">Oct 12, 2026</time></strong><br>Oscura</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/stick-to-your-guns-no-cure-and-vomit-forth-in-bradenton/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-13">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">Thrown · Norma Jean · Half Me · Boltcutter</h3>
-        <p class="meta"><strong><time datetime="2026-10-13">Oct 13, 2026</time></strong><br>Albatross</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/thrown-norma-jean-half-me-and-boltcutter-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-14">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">Thrown</h3>
-        <p class="meta"><strong><time datetime="2026-10-14">Oct 14, 2026</time></strong><br>The Orpheum</p>
-        <a class="btn primary" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-15">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">Arch Enemy &amp; The Black Dahlia Murder</h3>
-        <p class="meta"><strong><time datetime="2026-10-15">Oct 15, 2026</time></strong><br>The Beacham</p>
-        <a class="btn primary" href="https://www.visitorlando.com/event/arch-enemy-%2B-the-black-dahlia-murder/34717/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Clearwater" data-end-date="2026-10-16">
-        <div class="kicker">Clearwater, Florida</div>
-        <h3 class="band">Chad Gray · Butcher Babies · Devil&#39;s Cut</h3>
-        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>OCC Road House &amp; Museum — Music Hall</p>
-        <a class="btn primary" href="https://shop.occroadhouse.com/collections/road-house-nation-presents-chad-gray-w-special-guests-devils-cut-and-butcher-babies-10-16-26" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2026-10-16">
-        <div class="kicker">Fort Lauderdale, Florida</div>
-        <h3 class="band">Arch Enemy &amp; The Black Dahlia Murder</h3>
-        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>Revolution Live at the Backyard</p>
-        <a class="btn primary" href="https://www.jointherevolution.net/concerts/arch-enemy-the-black-dahlia-murder/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-16">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">sunn O)))</h3>
-        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>FIVE</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/sunn-o-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-16">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">Portrayal of Guilt &amp; Helvetica</h3>
-        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>Will&#39;s Pub</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/portrayal-of-guilt-and-helvetica-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-16">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">Combichrist</h3>
-        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>The Orpheum</p>
-        <a class="btn primary" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Gainesville" data-end-date="2026-10-17">
-        <div class="kicker">Gainesville, Florida</div>
-        <h3 class="band">Butcher Babies</h3>
-        <p class="meta"><strong><time datetime="2026-10-17">Oct 17, 2026</time></strong><br>Heartwood Soundstage</p>
-        <a class="btn primary" href="https://app.opendate.io/e/butcher-babies-october-17-2026-741986" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Miami" data-end-date="2026-10-17">
-        <div class="kicker">Miami, Florida</div>
-        <h3 class="band">Portrayal of Guilt · Headfoam · Absolver · Vertical Burial</h3>
-        <p class="meta"><strong><time datetime="2026-10-17">Oct 17, 2026</time></strong><br>Churchill&#39;s Pub</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/portrayal-of-guilt-headfoam-absolver-and-vertical-burial-in-miami/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="St. Petersburg" data-end-date="2026-10-18">
-        <div class="kicker">St. Petersburg, Florida</div>
-        <h3 class="band">Arch Enemy &amp; The Black Dahlia Murder</h3>
-        <p class="meta"><strong><time datetime="2026-10-18">Oct 18, 2026</time></strong><br>Jannus Live</p>
-        <a class="btn primary" href="https://noclubs.com/events/arch-enemy-the-black-dahlia-murder-wrath-across-north-america-2026/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-19">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">Stryper</h3>
-        <p class="meta"><strong><time datetime="2026-10-19">Oct 19, 2026</time></strong><br>FIVE</p>
-        <a class="btn primary" href="https://fivejax.com/tickets/stryper" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-19">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">The Convalescence</h3>
-        <p class="meta"><strong><time datetime="2026-10-19">Oct 19, 2026</time></strong><br>The Orpheum</p>
-        <a class="btn primary" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="St. Petersburg" data-end-date="2026-10-20">
-        <div class="kicker">St. Petersburg, Florida</div>
-        <h3 class="band">Dying Fetus &amp; Sanguisugabogg</h3>
-        <p class="meta"><strong><time datetime="2026-10-20">Oct 20, 2026</time></strong><br>Jannus Live</p>
-        <a class="btn primary" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Gainesville" data-end-date="2026-10-25">
-        <div class="kicker">Gainesville, Florida</div>
-        <h3 class="band">THE FEST 24 — Torche &amp; Iron Reagan among the lineup</h3>
-        <p class="meta"><strong><time datetime="2026-10-23">Oct 23, 2026</time> – <time datetime="2026-10-25">Oct 25, 2026</time></strong><br>Multiple venues — see festival schedule</p>
-        <a class="btn primary" href="https://thefestfl.com/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Miami" data-end-date="2026-10-23">
-        <div class="kicker">Miami, Florida</div>
-        <h3 class="band">Torche · Bleeth · Orbiter · Wastelands · Inscribed</h3>
-        <p class="meta"><strong><time datetime="2026-10-23">Oct 23, 2026</time></strong><br>Churchill&#39;s Pub</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/torche-bleeth-wastelands-inscribed-in-miami/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-23">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">Nekrogoblikon · Aborted · Signs of the Swarm · Party Cannon</h3>
-        <p class="meta"><strong><time datetime="2026-10-23">Oct 23, 2026</time></strong><br>The Beacham</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/nekrogoblikon-aborted-signs-of-the-swam-and-party-cannon-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-29">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">GWAR</h3>
-        <p class="meta"><strong><time datetime="2026-10-29">Oct 29, 2026</time></strong><br>FIVE</p>
-        <a class="btn primary" href="https://fivejax.com/tickets/gwar" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-30">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">PeelingFlesh</h3>
-        <p class="meta"><strong><time datetime="2026-10-30">Oct 30, 2026</time></strong><br>Albatross</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/peelingflesh-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-31">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">Genitorturers &amp; Nathan James</h3>
-        <p class="meta"><strong><time datetime="2026-10-31">Oct 31, 2026</time></strong><br>Conduit</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/genitorturers-live-lewd-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-11-03">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">OK Goodnight · Lux Terminus · Eve</h3>
-        <p class="meta"><strong><time datetime="2026-11-03">Nov 3, 2026</time></strong><br>Conduit</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/ok-goodnight-lux-terminus-and-eve-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2026-11-04">
-        <div class="kicker">Fort Lauderdale, Florida</div>
-        <h3 class="band">GWAR · Midnight · Mac Sabbath · X-Cops</h3>
-        <p class="meta"><strong><time datetime="2026-11-04">Nov 4, 2026</time></strong><br>Revolution Live</p>
-        <a class="btn primary" href="https://www.jointherevolution.net/concerts/gwar-2/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-11-04">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">Herakleion</h3>
-        <p class="meta"><strong><time datetime="2026-11-04">Nov 4, 2026</time></strong><br>The Albatross</p>
-        <a class="btn primary" href="https://herakleion.net/news" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-11-05">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">GWAR · Midnight · Mac Sabbath · X-Cops</h3>
-        <p class="meta"><strong><time datetime="2026-11-05">Nov 5, 2026</time></strong><br>The Beacham</p>
-        <a class="btn primary" href="https://www.concertarchives.org/venues/the-beacham" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tallahassee" data-end-date="2026-11-05">
-        <div class="kicker">Tallahassee, Florida</div>
-        <h3 class="band">Herakleion</h3>
-        <p class="meta"><strong><time datetime="2026-11-05">Nov 5, 2026</time></strong><br>The Bark</p>
-        <a class="btn primary" href="https://herakleion.net/news" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-11-06">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">Herakleion</h3>
-        <p class="meta"><strong><time datetime="2026-11-06">Nov 6, 2026</time></strong><br>The Brass Mug</p>
-        <a class="btn primary" href="https://herakleion.net/news" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-11-07">
-        <div class="kicker">Jacksonville, Florida</div>
-        <h3 class="band">Girl of Glass</h3>
-        <p class="meta"><strong><time datetime="2026-11-07">Nov 7, 2026</time></strong><br>Hard Love</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/girl-of-glass-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-11-12">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">Forbidden</h3>
-        <p class="meta"><strong><time datetime="2026-11-12">Nov 12, 2026</time></strong><br>Conduit</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/forbidden-chaos-by-design-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Destin" data-end-date="2026-11-15">
-        <div class="kicker">Destin, Florida</div>
-        <h3 class="band">Forbidden</h3>
-        <p class="meta"><strong><time datetime="2026-11-15">Nov 15, 2026</time></strong><br>Club LA</p>
-        <a class="btn primary" href="https://www.livenation.com/artist/K8vZ917GEf0/forbidden-events" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-11-20">
-        <div class="kicker">Tampa, Florida</div>
-        <h3 class="band">Miss May I &amp; Born of Osiris</h3>
-        <p class="meta"><strong><time datetime="2026-11-20">Nov 20, 2026</time></strong><br>The Orpheum</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/miss-may-i-x-born-of-osiris-in-tampa/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2026-11-27">
-        <div class="kicker">Fort Lauderdale, Florida</div>
-        <h3 class="band">Slaughter To Prevail</h3>
-        <p class="meta"><strong><time datetime="2026-11-27">Nov 27, 2026</time></strong><br>Revolution Live</p>
-        <a class="btn primary" href="https://www.jointherevolution.net/concerts/slaughter-to-prevail/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-12-11">
-        <div class="kicker">Orlando, Florida</div>
-        <h3 class="band">Insomnium &amp; Amorphis</h3>
-        <p class="meta"><strong><time datetime="2026-12-11">Dec 11, 2026</time></strong><br>The Abbey</p>
-        <a class="btn primary" href="https://www.endoxabooking.com/tm-event/insomnium-amorphis-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
-      </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-12-12">
+    <div id="florida-shows" class="grid tour-grid"><article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-12-12">
         <div class="kicker">Jacksonville, Florida</div>
         <h3 class="band">Amorphis &amp; Insomnium</h3>
         <p class="meta"><strong><time datetime="2026-12-12">Dec 12, 2026</time></strong><br>Albatross</p>
         <a class="btn primary" href="https://www.ticketweb.com/event/amorphis-insomnium-in-jacksonville-albatross-tickets/14282014?pl=endoxa" target="_blank" rel="noopener">Event details / tickets</a>
       </article>
-
-      <article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-12-16">
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-12-16">
         <div class="kicker">Jacksonville, Florida</div>
         <h3 class="band">Distant</h3>
         <p class="meta"><strong><time datetime="2026-12-16">Dec 16, 2026</time></strong><br>Albatross</p>
         <a class="btn primary" href="https://www.endoxabooking.com/tm-event/distant-into-despair-tour-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
       </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-12-17">
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-12-17">
         <div class="kicker">Orlando, Florida</div>
         <h3 class="band">Distant</h3>
         <p class="meta"><strong><time datetime="2026-12-17">Dec 17, 2026</time></strong><br>The Abbey</p>
         <a class="btn primary" href="https://www.endoxabooking.com/tm-event/distant-into-despair-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
       </article>
-
-      <article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-12-18">
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-12-18">
         <div class="kicker">Tampa, Florida</div>
         <h3 class="band">Bodysnatcher</h3>
         <p class="meta"><strong><time datetime="2026-12-18">Dec 18, 2026</time></strong><br>The Orpheum</p>
         <a class="btn primary" href="https://www.endoxabooking.com/tm-event/bodysnatchers-christmas-vacation-in-tampa/" target="_blank" rel="noopener">Event details / tickets</a>
       </article>
-
-      <article class="card tour-card florida-show" data-city="Miami" data-end-date="2027-02-12">
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-12-18">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Druid Lord · Wharflurch · Gnarcoossee · Desecrated Altar</h3>
+<p class="meta"><strong><time datetime="2026-12-18">Dec 18, 2026</time></strong><br>Will's Pub</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/druid-lord-wharflurch-gnarcoossee-and-desecrated-altar-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-03">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Moths — Unending Paths</h3>
+<p class="meta"><strong><time datetime="2027-02-03">Feb 3, 2027</time></strong><br>Will's Pub</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/moths-unending-paths-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2027-02-09">
+<div class="kicker">Tampa, Florida</div><h3 class="band">Knoll</h3>
+<p class="meta"><strong><time datetime="2027-02-09">Feb 9, 2027</time></strong><br>New World Music Hall</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/knoll-in-tampa/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Miami" data-end-date="2027-02-10">
+<div class="kicker">Miami, Florida</div><h3 class="band">Knoll</h3>
+<p class="meta"><strong><time datetime="2027-02-10">Feb 10, 2027</time></strong><br>Lincoln's Beard</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/knoll-in-miami/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Pensacola" data-end-date="2027-02-10"><div class="kicker">Pensacola, Florida</div><h3 class="band">Nervosa · Embryonic Autopsy</h3><p class="meta"><strong><time datetime="2027-02-10">Feb 10, 2027</time></strong><br>The Handlebar</p><a class="btn primary" href="https://www.nervosaofficial.com/slavemachinetour" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-11">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Knoll</h3>
+<p class="meta"><strong><time datetime="2027-02-11">Feb 11, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/knoll-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2027-02-11"><div class="kicker">Tampa, Florida</div><h3 class="band">Nervosa · Embryonic Autopsy</h3><p class="meta"><strong><time datetime="2027-02-11">Feb 11, 2027</time></strong><br>The Orpheum</p><a class="btn primary" href="https://www.eventbrite.com/e/nervosa-tickets-1994630043153" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Miami" data-end-date="2027-02-12">
         <div class="kicker">Miami, Florida</div>
         <h3 class="band">Nervosa &amp; Embryonic Autopsy</h3>
         <p class="meta"><strong><time datetime="2027-02-12">Feb 12, 2027</time></strong><br>Churchill&#39;s Pub</p>
         <a class="btn primary" href="https://www.ticketweb.com/event/nervosa-embryonic-autopsy-and-more-churchills-pub-tickets/14269484?pl=endoxa" target="_blank" rel="noopener">Event details / tickets</a>
       </article>
-
-      <article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-13">
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-13">
         <div class="kicker">Orlando, Florida</div>
         <h3 class="band">Nervosa &amp; Embryonic Autopsy</h3>
         <p class="meta"><strong><time datetime="2027-02-13">Feb 13, 2027</time></strong><br>Conduit</p>
         <a class="btn primary" href="https://www.endoxabooking.com/tm-event/nervosa-embryonic-autopsy-and-more-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
       </article>
-    </div>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-18">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Opal in Sky</h3>
+<p class="meta"><strong><time datetime="2027-02-18">Feb 18, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/opal-in-sky-coming-to-america-part-iii-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2027-02-19">
+<div class="kicker">Jacksonville, Florida</div><h3 class="band">Opal in Sky</h3>
+<p class="meta"><strong><time datetime="2027-02-19">Feb 19, 2027</time></strong><br>Albatross</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/opal-in-sky-coming-to-american-part-iii-tour-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Miami" data-end-date="2027-02-19">
+<div class="kicker">Miami, Florida</div><h3 class="band">Iron Reagan · Creeping Death · Inhuman Condition · Crud</h3>
+<p class="meta"><strong><time datetime="2027-02-19">Feb 19, 2027</time></strong><br>Las Rosas</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/iron-reagan-creeping-death-inhuman-condition-and-crud-in-miami/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2027-02-23"><div class="kicker">Tampa, Florida</div><h3 class="band">Onslaught · Profanatica · Void</h3><p class="meta"><strong><time datetime="2027-02-23">Feb 23, 2027</time></strong><br>Brass Mug</p><a class="btn primary" href="https://www.lambgoat.com/news/56309/onslaught-update-winter-2027-tour-date-details/" target="_blank" rel="noopener">Tour announcement / details</a></article>
+<article class="card tour-card florida-show" data-city="Miami" data-end-date="2027-02-24">
+<div class="kicker">Miami, Florida</div><h3 class="band">Onslaught · Profanatica · Void</h3>
+<p class="meta"><strong><time datetime="2027-02-24">Feb 24, 2027</time></strong><br>Churchill's Pub</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/onslaught-profanatica-and-void-in-miami/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-25">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Onslaught · Profanatica · Void · Antagonizör</h3>
+<p class="meta"><strong><time datetime="2027-02-25">Feb 25, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/onslaught-profanatica-void-antagonizor-and-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-02-28">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Beyond Creation — The Aura anniversary tour</h3>
+<p class="meta"><strong><time datetime="2027-02-28">Feb 28, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/beyond-creation-the-aura-15th-anniversary-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-03-13">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Dying Fetus</h3>
+<p class="meta"><strong><time datetime="2027-03-13">Mar 13, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/dying-fetus-u-s-tour-2027-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-03-14">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Bulldozer · Abysmal Lord</h3>
+<p class="meta"><strong><time datetime="2027-03-14">Mar 14, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/bulldozer-fallen-angel-tour-2027-with-abysmal-lord-and-more-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2027-03-14">
+<div class="kicker">Tampa, Florida</div><h3 class="band">Dying Fetus</h3>
+<p class="meta"><strong><time datetime="2027-03-14">Mar 14, 2027</time></strong><br>The Orpheum</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/dying-fetus-u-s-tour-2027-in-tampa/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-03-26">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Extermination Dismemberment · Organectomy · Vomit Forth · Necroticgorebeast</h3>
+<p class="meta"><strong><time datetime="2027-03-26">Mar 26, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/extermination-dismemberment-organectomy-vomit-forth-and-necroticgorebeast-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-03-27">
+<div class="kicker">Orlando, Florida</div><h3 class="band">JILUKA · The Last Ten Seconds of Life · Traitors</h3>
+<p class="meta"><strong><time datetime="2027-03-27">Mar 27, 2027</time></strong><br>The Abbey</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/jiluka-the-last-ten-seconds-of-life-and-traitors-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2027-05-02">
+<div class="kicker">Orlando, Florida</div><h3 class="band">Seven Spires · Aether Realm</h3>
+<p class="meta"><strong><time datetime="2027-05-02">May 2, 2027</time></strong><br>Conduit</p>
+<a class="btn primary" href="https://www.endoxabooking.com/tm-event/seven-spires-aether-realm-the-pale-bones-and-bloodshed-tour-2027-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Daytona Beach" data-end-date="2027-05-09"><div class="kicker">Daytona Beach, Florida</div><h3 class="band">Welcome to Rockville 2027</h3><p class="meta"><strong><time datetime="2027-05-06">May 6, 2027</time> – May 9, 2027</strong><br>Daytona International Speedway</p><a class="btn primary" href="https://welcometorockville.com/lineup/" target="_blank" rel="noopener">Event details / tickets</a></article>
+<article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2027-05-09"><div class="kicker">Fort Lauderdale, Florida</div><h3 class="band">Meshuggah · Testament · Blood Incantation</h3><p class="meta"><strong><time datetime="2027-05-09">May 9, 2027</time></strong><br>FTL War Memorial Auditorium</p><a class="btn primary" href="https://www.livenation.com/event/vvG1VZ_4lPB5Cp/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation" target="_blank" rel="noopener">Event details / tickets</a></article></div>
     <p id="florida-empty" class="empty-state" hidden>No upcoming shows match these filters. Try another city or month.</p>
-    <details id="florida-archive" hidden>
+    <details id="florida-archive">
       <summary>Past Florida listings</summary>
-      <div id="florida-archive-shows" class="grid tour-grid"></div>
+      <div id="florida-archive-shows" class="grid tour-grid"><article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-07">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">He Is Legend</h3>
+        <p class="meta"><strong><time datetime="2026-10-07">Oct 7, 2026</time></strong><br>Conduit</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/he-is-legend-the-time-travel-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-08">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">PIG</h3>
+        <p class="meta"><strong><time datetime="2026-10-08">Oct 8, 2026</time></strong><br>Conduit</p>
+        <a class="btn" href="https://www.endoxabooking.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-09">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">PIG</h3>
+        <p class="meta"><strong><time datetime="2026-10-09">Oct 9, 2026</time></strong><br>The Orpheum</p>
+        <a class="btn" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-10">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">NiNi &amp; Seven Kingdoms</h3>
+        <p class="meta"><strong><time datetime="2026-10-10">Oct 10, 2026</time></strong><br>Conduit</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/nini-seven-kingdoms-and-more-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-11">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">Spite · Stick To Your Guns · No Cure · Vomit Forth</h3>
+        <p class="meta"><strong><time datetime="2026-10-11">Oct 11, 2026</time></strong><br>FIVE</p>
+        <a class="btn" href="https://fivejax.com/tickets/spite" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-11">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">NiNi</h3>
+        <p class="meta"><strong><time datetime="2026-10-11">Oct 11, 2026</time></strong><br>The Orpheum</p>
+        <a class="btn" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Bradenton" data-end-date="2026-10-12">
+        <div class="kicker">Bradenton, Florida</div>
+        <h3 class="band">Stick To Your Guns · No Cure · Vomit Forth</h3>
+        <p class="meta"><strong><time datetime="2026-10-12">Oct 12, 2026</time></strong><br>Oscura</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/stick-to-your-guns-no-cure-and-vomit-forth-in-bradenton/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-13">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">Thrown · Norma Jean · Half Me · Boltcutter</h3>
+        <p class="meta"><strong><time datetime="2026-10-13">Oct 13, 2026</time></strong><br>Albatross</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/thrown-norma-jean-half-me-and-boltcutter-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-14">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">Thrown</h3>
+        <p class="meta"><strong><time datetime="2026-10-14">Oct 14, 2026</time></strong><br>The Orpheum</p>
+        <a class="btn" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-15">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">Arch Enemy &amp; The Black Dahlia Murder</h3>
+        <p class="meta"><strong><time datetime="2026-10-15">Oct 15, 2026</time></strong><br>The Beacham</p>
+        <a class="btn" href="https://www.visitorlando.com/event/arch-enemy-%2B-the-black-dahlia-murder/34717/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Clearwater" data-end-date="2026-10-16">
+        <div class="kicker">Clearwater, Florida</div>
+        <h3 class="band">Chad Gray · Butcher Babies · Devil&#39;s Cut</h3>
+        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>OCC Road House &amp; Museum — Music Hall</p>
+        <a class="btn" href="https://shop.occroadhouse.com/collections/road-house-nation-presents-chad-gray-w-special-guests-devils-cut-and-butcher-babies-10-16-26" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2026-10-16">
+        <div class="kicker">Fort Lauderdale, Florida</div>
+        <h3 class="band">Arch Enemy &amp; The Black Dahlia Murder</h3>
+        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>Revolution Live at the Backyard</p>
+        <a class="btn" href="https://www.jointherevolution.net/concerts/arch-enemy-the-black-dahlia-murder/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-16">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">sunn O)))</h3>
+        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>FIVE</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/sunn-o-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-16">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">Portrayal of Guilt &amp; Helvetica</h3>
+        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>Will&#39;s Pub</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/portrayal-of-guilt-and-helvetica-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-16">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">Combichrist</h3>
+        <p class="meta"><strong><time datetime="2026-10-16">Oct 16, 2026</time></strong><br>The Orpheum</p>
+        <a class="btn" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Gainesville" data-end-date="2026-10-17">
+        <div class="kicker">Gainesville, Florida</div>
+        <h3 class="band">Butcher Babies</h3>
+        <p class="meta"><strong><time datetime="2026-10-17">Oct 17, 2026</time></strong><br>Heartwood Soundstage</p>
+        <a class="btn" href="https://app.opendate.io/e/butcher-babies-october-17-2026-741986" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Miami" data-end-date="2026-10-17">
+        <div class="kicker">Miami, Florida</div>
+        <h3 class="band">Portrayal of Guilt · Headfoam · Absolver · Vertical Burial</h3>
+        <p class="meta"><strong><time datetime="2026-10-17">Oct 17, 2026</time></strong><br>Churchill&#39;s Pub</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/portrayal-of-guilt-headfoam-absolver-and-vertical-burial-in-miami/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="St. Petersburg" data-end-date="2026-10-18">
+        <div class="kicker">St. Petersburg, Florida</div>
+        <h3 class="band">Arch Enemy &amp; The Black Dahlia Murder</h3>
+        <p class="meta"><strong><time datetime="2026-10-18">Oct 18, 2026</time></strong><br>Jannus Live</p>
+        <a class="btn" href="https://noclubs.com/events/arch-enemy-the-black-dahlia-murder-wrath-across-north-america-2026/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-19">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">Stryper</h3>
+        <p class="meta"><strong><time datetime="2026-10-19">Oct 19, 2026</time></strong><br>FIVE</p>
+        <a class="btn" href="https://fivejax.com/tickets/stryper" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-10-19">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">The Convalescence</h3>
+        <p class="meta"><strong><time datetime="2026-10-19">Oct 19, 2026</time></strong><br>The Orpheum</p>
+        <a class="btn" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="St. Petersburg" data-end-date="2026-10-20">
+        <div class="kicker">St. Petersburg, Florida</div>
+        <h3 class="band">Dying Fetus &amp; Sanguisugabogg</h3>
+        <p class="meta"><strong><time datetime="2026-10-20">Oct 20, 2026</time></strong><br>Jannus Live</p>
+        <a class="btn" href="https://www.theorpheum.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Gainesville" data-end-date="2026-10-25">
+        <div class="kicker">Gainesville, Florida</div>
+        <h3 class="band">THE FEST 24 — Torche &amp; Iron Reagan among the lineup</h3>
+        <p class="meta"><strong><time datetime="2026-10-23">Oct 23, 2026</time> – <time datetime="2026-10-25">Oct 25, 2026</time></strong><br>Multiple venues — see festival schedule</p>
+        <a class="btn" href="https://thefestfl.com/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Miami" data-end-date="2026-10-23">
+        <div class="kicker">Miami, Florida</div>
+        <h3 class="band">Torche · Bleeth · Orbiter · Wastelands · Inscribed</h3>
+        <p class="meta"><strong><time datetime="2026-10-23">Oct 23, 2026</time></strong><br>Churchill&#39;s Pub</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/torche-bleeth-wastelands-inscribed-in-miami/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-23">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">Nekrogoblikon · Aborted · Signs of the Swarm · Party Cannon</h3>
+        <p class="meta"><strong><time datetime="2026-10-23">Oct 23, 2026</time></strong><br>The Beacham</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/nekrogoblikon-aborted-signs-of-the-swam-and-party-cannon-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-29">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">GWAR</h3>
+        <p class="meta"><strong><time datetime="2026-10-29">Oct 29, 2026</time></strong><br>FIVE</p>
+        <a class="btn" href="https://fivejax.com/tickets/gwar" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-10-30">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">PeelingFlesh</h3>
+        <p class="meta"><strong><time datetime="2026-10-30">Oct 30, 2026</time></strong><br>Albatross</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/peelingflesh-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-10-31">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">Genitorturers &amp; Nathan James</h3>
+        <p class="meta"><strong><time datetime="2026-10-31">Oct 31, 2026</time></strong><br>Conduit</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/genitorturers-live-lewd-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-11-03">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">OK Goodnight · Lux Terminus · Eve</h3>
+        <p class="meta"><strong><time datetime="2026-11-03">Nov 3, 2026</time></strong><br>Conduit</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/ok-goodnight-lux-terminus-and-eve-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2026-11-04">
+        <div class="kicker">Fort Lauderdale, Florida</div>
+        <h3 class="band">GWAR · Midnight · Mac Sabbath · X-Cops</h3>
+        <p class="meta"><strong><time datetime="2026-11-04">Nov 4, 2026</time></strong><br>Revolution Live</p>
+        <a class="btn" href="https://www.jointherevolution.net/concerts/gwar-2/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-11-04">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">Herakleion</h3>
+        <p class="meta"><strong><time datetime="2026-11-04">Nov 4, 2026</time></strong><br>The Albatross</p>
+        <a class="btn" href="https://herakleion.net/news" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-11-05">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">GWAR · Midnight · Mac Sabbath · X-Cops</h3>
+        <p class="meta"><strong><time datetime="2026-11-05">Nov 5, 2026</time></strong><br>The Beacham</p>
+        <a class="btn" href="https://www.concertarchives.org/venues/the-beacham" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tallahassee" data-end-date="2026-11-05">
+        <div class="kicker">Tallahassee, Florida</div>
+        <h3 class="band">Herakleion</h3>
+        <p class="meta"><strong><time datetime="2026-11-05">Nov 5, 2026</time></strong><br>The Bark</p>
+        <a class="btn" href="https://herakleion.net/news" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-11-06">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">Herakleion</h3>
+        <p class="meta"><strong><time datetime="2026-11-06">Nov 6, 2026</time></strong><br>The Brass Mug</p>
+        <a class="btn" href="https://herakleion.net/news" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Jacksonville" data-end-date="2026-11-07">
+        <div class="kicker">Jacksonville, Florida</div>
+        <h3 class="band">Girl of Glass</h3>
+        <p class="meta"><strong><time datetime="2026-11-07">Nov 7, 2026</time></strong><br>Hard Love</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/girl-of-glass-in-jacksonville/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-11-12">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">Forbidden</h3>
+        <p class="meta"><strong><time datetime="2026-11-12">Nov 12, 2026</time></strong><br>Conduit</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/forbidden-chaos-by-design-tour-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Destin" data-end-date="2026-11-15">
+        <div class="kicker">Destin, Florida</div>
+        <h3 class="band">Forbidden</h3>
+        <p class="meta"><strong><time datetime="2026-11-15">Nov 15, 2026</time></strong><br>Club LA</p>
+        <a class="btn" href="https://www.livenation.com/artist/K8vZ917GEf0/forbidden-events" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Tampa" data-end-date="2026-11-20">
+        <div class="kicker">Tampa, Florida</div>
+        <h3 class="band">Miss May I &amp; Born of Osiris</h3>
+        <p class="meta"><strong><time datetime="2026-11-20">Nov 20, 2026</time></strong><br>The Orpheum</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/miss-may-i-x-born-of-osiris-in-tampa/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Fort Lauderdale" data-end-date="2026-11-27">
+        <div class="kicker">Fort Lauderdale, Florida</div>
+        <h3 class="band">Slaughter To Prevail</h3>
+        <p class="meta"><strong><time datetime="2026-11-27">Nov 27, 2026</time></strong><br>Revolution Live</p>
+        <a class="btn" href="https://www.jointherevolution.net/concerts/slaughter-to-prevail/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article>
+<article class="card tour-card florida-show" data-city="Orlando" data-end-date="2026-12-11">
+        <div class="kicker">Orlando, Florida</div>
+        <h3 class="band">Insomnium &amp; Amorphis</h3>
+        <p class="meta"><strong><time datetime="2026-12-11">Dec 11, 2026</time></strong><br>The Abbey</p>
+        <a class="btn" href="https://www.endoxabooking.com/tm-event/insomnium-amorphis-in-orlando/" target="_blank" rel="noopener">Event details / tickets</a>
+      </article></div>
     </details>
   </section>
 
@@ -414,52 +437,9 @@
     <div class="actions"><a class="btn primary" href="gallery.html">See the full gallery</a></div>
   </section>
 
-  <section class="tour-board" aria-labelledby="tour-board-title">
-    <div class="section-head tour-board-head">
-      <div><div class="eyebrow">On the road</div><h2 id="tour-board-title">Upcoming tours &amp; shows</h2></div>
-      <p>Upcoming listings as of October 6, 2026. Past dates and cancelled tours are archived below. Confirm current details with the artist or venue before buying tickets or traveling.</p>
-    </div>
-    <div class="grid tour-grid">
-      <article class="card tour-card">
-        <div class="kicker">Chaos By Design US Tour 2026</div>
-        <h3 class="band">Forbidden</h3>
-        <ul class="tour-dates">
-          <li><time datetime="2026-10-26">Oct. 26, 2026</time><span>The Federal Theatre — Denver, CO</span></li>
-          <li><time datetime="2026-10-30">Oct. 30, 2026</time><span>Reggies Rock Club — Chicago, IL</span></li>
-          <li><time datetime="2026-11-07">Nov. 7, 2026</time><span>Empire Underground — Albany, NY</span></li>
-          <li><time datetime="2026-11-08">Nov. 8, 2026</time><span>Mickey's Black Box — Lititz, PA</span></li>
-          <li><time datetime="2026-11-15">Nov. 15, 2026</time><span>Club LA — Destin, FL</span></li>
-        </ul>
-        <a class="btn primary" target="_blank" rel="noopener" href="https://www.livenation.com/artist/K8vZ917GEf0/forbidden-events">Tour dates / tickets</a>
-      </article>
-
-      <article class="card tour-card">
-        <div class="kicker">The Great NOLA Trendkill</div>
-        <h3 class="band">Pantera &amp; Friends</h3>
-        <ul class="tour-dates">
-          <li><time datetime="2026-11-20">Nov. 20–21, 2026</time><span>UNO Lakefront Arena — New Orleans, LA</span></li>
-        </ul>
-        <p>Two nights with Pantera, Down, Black Label Society, Power Trip, Corrosion of Conformity, Crowbar, Pig Destroyer, Eyehategod, Rāde, and Herakleion.</p>
-        <a class="btn primary" target="_blank" rel="noopener" href="https://pantera.com/2026/09/08/the-great-nola-trendkill-nov-20-21-2026-artist-presale-starts-now/">Official event details</a>
-      </article>
-
-      <article class="card tour-card">
-        <div class="kicker">Fall Tourture '26</div>
-        <h3 class="band">Herakleion</h3>
-        <ul class="tour-dates">
-          <li><time datetime="2026-10-19">Oct. 19, 2026</time><span>Magnolia Bar — Louisville, KY</span></li>
-          <li><time datetime="2026-10-20">Oct. 20, 2026</time><span>The Sinkhole — St. Louis, MO</span></li>
-          <li><time datetime="2026-10-21">Oct. 21, 2026</time><span>Reggies Music Joint — Chicago, IL</span></li>
-          <li><time datetime="2026-10-25">Oct. 25, 2026</time><span>Area 54 — Buffalo, NY</span></li>
-          <li><time datetime="2026-10-28">Oct. 28, 2026</time><span>Lucky 13 Saloon — Brooklyn, NY</span></li>
-          <li><time datetime="2026-11-02">Nov. 2, 2026</time><span>Chapel of Bones — Raleigh, NC</span></li>
-          <li><time datetime="2026-11-06">Nov. 6, 2026</time><span>The Brass Mug — Tampa, FL</span></li>
-          <li><time datetime="2026-11-20">Nov. 20, 2026</time><span>The Great NOLA Trendkill — New Orleans, LA</span></li>
-        </ul>
-        <a class="btn primary" target="_blank" rel="noopener" href="https://herakleion.net/news">Official tour details</a>
-      </article>
-
-      <article class="card tour-card">
+<section class="tour-board" aria-labelledby="tour-board-title">
+<div class="section-head"><div><div class="eyebrow">On the road</div><h2 id="tour-board-title">Upcoming tours &amp; shows</h2></div><p>Selected announced tours, reviewed December 12, 2026. Florida stops appear above where listed. Check the linked announcement or promoter for current details.</p></div>
+<div id="upcoming-tours" class="grid tour-grid"><article class="card tour-card" data-tour-end="2027-05-09"><div class="kicker">The Forty-Year Anomaly — 2027</div><h3 class="band">Meshuggah · Testament · Blood Incantation</h3><p class="meta">May 9 — FTL War Memorial Auditorium, Fort Lauderdale. Meshuggah, Testament, and Blood Incantation are also on the May 8 Rockville bill in Daytona Beach.</p><a class="btn primary" href="https://www.livenation.com/event/vvG1VZ_4lPB5Cp/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation" target="_blank" rel="noopener">Event details / tickets</a></article><article class="card tour-card" data-tour-end="2027-04-11">
         <div class="kicker">Underworld Dissonance 2027</div>
         <h3 class="band">Coroner &amp; Nile</h3>
         <ul class="tour-dates">
@@ -474,16 +454,48 @@
         </ul>
         <p>Co-headlining U.S. tour with support from Syn Absence and another guest to be announced.</p>
         <a class="btn primary" target="_blank" rel="noopener" href="https://nile-official.com/">Official Nile tour page</a>
+      </article><article class="card tour-card" data-tour-end="2027-02-25"><div class="kicker">The Force From Hell — February 2027</div><h3 class="band">Onslaught · Profanatica · Void</h3><p class="meta">Florida dates: Feb 23 — Brass Mug, Tampa; Feb 24 — Churchill’s Pub, Miami; Feb 25 — Conduit, Orlando.</p><a class="btn primary" href="https://www.lambgoat.com/news/56309/onslaught-update-winter-2027-tour-date-details/" target="_blank" rel="noopener">Tour announcement / details</a></article>
+<article class="card tour-card" data-tour-end="2027-03-20"><div class="kicker">Slave Machine — February–March 2027</div><h3 class="band">Nervosa · Embryonic Autopsy</h3><p class="meta">Florida dates: Feb 10 — The Handlebar, Pensacola; Feb 11 — The Orpheum, Tampa; Feb 12 — Churchill’s Pub, Miami; Feb 13 — Conduit, Orlando.</p><a class="btn primary" href="https://www.nervosaofficial.com/slavemachinetour" target="_blank" rel="noopener">Tour announcement / details</a></article>
+<article class="card tour-card" data-tour-end="2027-03-14"><div class="kicker">U.S. tour — March 2027</div><h3 class="band">Dying Fetus</h3><p class="meta">Florida dates: Mar 13 — Conduit, Orlando; Mar 14 — The Orpheum, Tampa.</p><a class="btn primary" href="https://www.endoxabooking.com/tm-event/dying-fetus-u-s-tour-2027-in-orlando/" target="_blank" rel="noopener">Tour announcement / details</a></article>
+<article class="card tour-card" data-tour-end="2027-03-14"><div class="kicker">Fallen Angel Tour 2027</div><h3 class="band">Bulldozer · Abysmal Lord</h3><p class="meta">Mar 14 — Conduit, Orlando. Follow the promoter for the complete local bill and current details.</p><a class="btn primary" href="https://www.endoxabooking.com/tm-event/bulldozer-fallen-angel-tour-2027-with-abysmal-lord-and-more-in-orlando/" target="_blank" rel="noopener">Tour announcement / details</a></article>
+<article class="card tour-card" data-tour-end="2027-04-24"><div class="kicker">Disrupting the Order — Spring 2027</div><h3 class="band">Power Trip</h3><p class="meta">North American run: Mar 20–Apr 24. Southeast stops include Asheville (Apr 5), Atlanta (Apr 6), and New Orleans (Apr 8). Support varies by date.</p><a class="btn primary" href="https://pitchfork.com/story/power-trip-launch-2027-north-american-tour/" target="_blank" rel="noopener">Tour announcement / details</a></article></div>
+<details><summary>Past &amp; cancelled tours</summary><div id="past-tours" class="grid tour-grid"><article class="card tour-card">
+        <div class="kicker">Chaos By Design US Tour 2026</div>
+        <h3 class="band">Forbidden</h3>
+        <ul class="tour-dates">
+          <li><time datetime="2026-10-26">Oct. 26, 2026</time><span>The Federal Theatre — Denver, CO</span></li>
+          <li><time datetime="2026-10-30">Oct. 30, 2026</time><span>Reggies Rock Club — Chicago, IL</span></li>
+          <li><time datetime="2026-11-07">Nov. 7, 2026</time><span>Empire Underground — Albany, NY</span></li>
+          <li><time datetime="2026-11-08">Nov. 8, 2026</time><span>Mickey's Black Box — Lititz, PA</span></li>
+          <li><time datetime="2026-11-15">Nov. 15, 2026</time><span>Club LA — Destin, FL</span></li>
+        </ul>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.livenation.com/artist/K8vZ917GEf0/forbidden-events">Tour dates / tickets</a>
       </article>
-    </div>
-
-    <section aria-labelledby="tour-archive-title">
-      <h2 id="tour-archive-title">Archived &amp; cancelled dates</h2>
-      <p>Past listings and cancelled tours are kept here for reference and are excluded from upcoming meetups.</p>
-      <details>
-        <summary>View archived and cancelled listings</summary>
-        <div class="grid tour-grid">
-      <article class="card tour-card">
+<article class="card tour-card">
+        <div class="kicker">The Great NOLA Trendkill</div>
+        <h3 class="band">Pantera &amp; Friends</h3>
+        <ul class="tour-dates">
+          <li><time datetime="2026-11-20">Nov. 20–21, 2026</time><span>UNO Lakefront Arena — New Orleans, LA</span></li>
+        </ul>
+        <p>Two nights with Pantera, Down, Black Label Society, Power Trip, Corrosion of Conformity, Crowbar, Pig Destroyer, Eyehategod, Rāde, and Herakleion.</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://pantera.com/2026/09/08/the-great-nola-trendkill-nov-20-21-2026-artist-presale-starts-now/">Official event details</a>
+      </article>
+<article class="card tour-card">
+        <div class="kicker">Fall Tourture '26</div>
+        <h3 class="band">Herakleion</h3>
+        <ul class="tour-dates">
+          <li><time datetime="2026-10-19">Oct. 19, 2026</time><span>Magnolia Bar — Louisville, KY</span></li>
+          <li><time datetime="2026-10-20">Oct. 20, 2026</time><span>The Sinkhole — St. Louis, MO</span></li>
+          <li><time datetime="2026-10-21">Oct. 21, 2026</time><span>Reggies Music Joint — Chicago, IL</span></li>
+          <li><time datetime="2026-10-25">Oct. 25, 2026</time><span>Area 54 — Buffalo, NY</span></li>
+          <li><time datetime="2026-10-28">Oct. 28, 2026</time><span>Lucky 13 Saloon — Brooklyn, NY</span></li>
+          <li><time datetime="2026-11-02">Nov. 2, 2026</time><span>Chapel of Bones — Raleigh, NC</span></li>
+          <li><time datetime="2026-11-06">Nov. 6, 2026</time><span>The Brass Mug — Tampa, FL</span></li>
+          <li><time datetime="2026-11-20">Nov. 20, 2026</time><span>The Great NOLA Trendkill — New Orleans, LA</span></li>
+        </ul>
+        <a class="btn" target="_blank" rel="noopener" href="https://herakleion.net/news">Official tour details</a>
+      </article>
+<article class="card tour-card">
         <div class="kicker">Cancelled · 2026 North American Shows</div>
         <h3 class="band">Voivod</h3>
         <p><strong>Cancelled tour — these dates are no longer upcoming meetups.</strong></p>
@@ -498,8 +510,7 @@
         </ul>
         <a class="btn" target="_blank" rel="noopener" href="https://www.voivod.com/#shows">Official band updates</a>
       </article>
-
-      <article class="card tour-card">
+<article class="card tour-card">
         <div class="kicker">Past dates · Run For Your Lives World Tour 2026</div>
         <h3 class="band">Iron Maiden</h3>
         <p><strong>Archived — all dates listed below have passed.</strong></p>
@@ -513,8 +524,7 @@
         </ul>
         <a class="btn" target="_blank" rel="noopener" href="https://www.ironmaiden.com/tour/run-for-your-lives-world-tour-2026/">Official tour information</a>
       </article>
-
-      <article class="card tour-card">
+<article class="card tour-card">
         <div class="kicker">Past dates · Toxic Mercenaries Tour 2026</div>
         <h3 class="band">Gammacide</h3>
         <p><strong>Archived — all dates listed below have passed.</strong></p>
@@ -524,15 +534,11 @@
           <li><time datetime="2026-09-20">Sep. 20, 2026</time><span>The Boman with Soulfly — Tulsa, OK</span></li>
         </ul>
         <a class="btn" target="_blank" rel="noopener" href="https://www.bandsintown.com/a/75939-gammacide">Historical tour information</a>
-      </article>
-        </div>
-      </details>
-    </section>
-    <p class="tour-updated">Listings reviewed October 6, 2026. Dates shown include the year.</p>
-    <p class="tour-disclaimer"><strong>Independent fan community:</strong> Thrashing the Crypts is not affiliated with, endorsed by, or officially connected to any artist listed here. Band names and tour details are provided for informational purposes; ticket availability and event details are controlled by the artists, venues, and ticket providers.</p>
-  </section>
+      </article></div></details>
+<p class="tour-updated">Listings reviewed December 12, 2026.</p>
+</section>
 
-  <div id="meetup-list" class="grid"></div>
+
 
 </div>
 </main>
@@ -557,6 +563,15 @@
     timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit"
   }).formatToParts(new Date()).map(part => [part.type, part.value]));
   const today = parts.year + "-" + parts.month + "-" + parts.day;
+  document.querySelectorAll("[data-tour-end]").forEach(card => {
+    card.querySelectorAll("li:has(time[datetime])").forEach(row => {
+      if (row.querySelector("time").dateTime < today) row.hidden = true;
+    });
+    if (card.dataset.tourEnd < today) {
+      document.getElementById("past-tours").appendChild(card);
+      card.querySelector(".btn")?.classList.remove("primary");
+    }
+  });
   host.querySelectorAll(".florida-show").forEach(card => {
     if (card.dataset.endDate < today) {
       card.querySelector(".kicker").textContent = "Past date · " + card.dataset.city + ", Florida";
