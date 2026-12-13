@@ -7,6 +7,19 @@
 <title>Gallery | Thrashing the Crypts</title>
 <meta name="description" content="Photos from Thrashing the Crypts shows, meetups, and nights in the metal community.">
 <link rel="stylesheet" href="styles.css">
+<style>
+
+.gallery-feature{margin:0 0 28px;border:1px solid var(--line);background:#050505}
+.gallery-feature img{display:block;width:100%;height:auto}
+.photo-wall{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;align-items:start}
+.photo-wall .photo-card,.photo-wall .photo-card:nth-child(even){padding:3px;transform:none}
+.photo-wall .photo-card a{display:block}
+.photo-wall .photo-card img,.photo-wall .photo-card.wide img{height:96px;width:100%;object-fit:cover}
+.photo-wall a:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
+.photo-wall a:hover img{filter:brightness(1.12)}
+@media(max-width:600px){.photo-wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.photo-wall .photo-card img,.photo-wall .photo-card.wide img{height:76px}}
+
+</style>
 <script defer src="script.js"></script>
 </head>
 <body>
