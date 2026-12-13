@@ -208,3 +208,6 @@ nav a{font-size:.875rem;letter-spacing:.065em;padding:10px}
 .supported-band .lead{max-width:680px}
 .band-socials{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:1rem}
 .band-socials a:hover{color:var(--ink)}
+
+.card::after{pointer-events:none}
+@media(max-width:600px){.section-head{flex-direction:column;align-items:flex-start;gap:8px}.section-head p{margin-top:0}.section-head h1{overflow-wrap:anywhere}.merch-grid .product-title{font-size:1.6rem}}
